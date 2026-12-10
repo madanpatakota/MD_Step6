@@ -1,0 +1,6 @@
+@Step6_HostAddress = http://localhost:5010
+
+GET {{Step6_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
